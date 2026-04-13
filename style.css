@@ -1,0 +1,16 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+:root { --primary: #ef4444; --dark: #1e293b; --light: #ffffff; }
+body { background: #fef2f2; }
+header { display: flex; justify-content: space-between; padding: 15px 40px; background: var(--light); }
+.logo { font-size: 22px; font-weight: 700; color: var(--primary); display: flex; gap: 8px; }
+nav ul { display: flex; gap: 20px; list-style: none; }
+nav a { color: var(--dark); text-decoration: none; font-weight: 500; }
+.hero { height: 40vh; background: linear-gradient(rgba(239,68,68,0.85), rgba(239,68,68,0.7)), url('https://picsum.photos/1920/1080?random=50') center/cover; display: flex; align-items: center; justify-content: center; flex-direction: column; }
+.hero h1 { color: white; font-size: 42px; }
+.hero p { color: rgba(255,255,255,0.9); }
+main { padding: 40px; }
+.classes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.class { background: white; padding: 30px; border-radius: 15px; text-align: center; }
+.class i { font-size: 40px; color: var(--primary); margin-bottom: 15px; }
+.class h3 { font-size: 18px; margin-bottom: 10px; }
+.class p { color: var(--primary); font-weight: 700; }
